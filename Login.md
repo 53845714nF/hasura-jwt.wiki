@@ -15,7 +15,7 @@ sequenceDiagram
     J->>H: GraphQL Query UserByEmail(Email)
     H->>P: SQL Query select User
     P-->>H: SQL User exist
-    H-->>J: HTTP Resp User exist
+    H-->>J: GraphQL Resp User exist
     
     J->>H: GraphQL Query GetUserRoles(id)
     H->>P: SQL Query get role
