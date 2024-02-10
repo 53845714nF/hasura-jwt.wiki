@@ -1,0 +1,21 @@
+
+
+## ER-Diagram of the Database
+
+```mermaid
+erDiagram
+    USER ||--o{ ASSIGNED_USER_ROLES : has
+    USER {
+        uuid id
+        string email
+        string password
+    }
+    ASSIGNED_USER_ROLES }|--|| USER_ROLE : has
+    ASSIGNED_USER_ROLES {
+        uuid user_id
+        string user_role_name
+    }
+    USER_ROLE {
+        string name
+    }
+```
