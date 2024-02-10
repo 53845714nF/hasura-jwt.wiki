@@ -4,7 +4,7 @@
 
 ```mermaid
 erDiagram
-    USER ||--o{ ASSIGNED_USER_ROLES : has
+    USER ||--|{ ASSIGNED_USER_ROLES : has
     USER {
         uuid id
         string email
