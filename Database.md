@@ -20,3 +20,6 @@ erDiagram
         string name
     }
 ```
+
+
+Use `gen_random_uuid()` function un uuid.
