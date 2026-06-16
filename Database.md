@@ -7,6 +7,7 @@ erDiagram
     USER ||--|{ ASSIGNED_USER_ROLES : has
     USER {
         uuid id
+        string name
         string email
         string password
     }
