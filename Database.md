@@ -22,4 +22,5 @@ erDiagram
 ```
 
 
-Use `gen_random_uuid()` function un uuid.
+Use `gen_random_uuid()` function un uuid. Create a the role `user` in user_role.
+More information at: [Hasura Migrations](https://github.com/53845714nF/hasura-jwt/blob/main/hasura/migrations/default/1707348091521_init/up.sql)
